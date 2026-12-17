@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OEM Partners — Animo Precision Solutions</title>
+<meta name="description" content="Animo partners with UAS manufacturers to extend their fielding capability — FSR, training, and in-country support in markets where standard OEM support structures don't operate.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="alternate icon" href="favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;900&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  --blk:#0A0A0A; --dark:#111111; --char:#1C1C1C;
+  --steel:#2A2A2A; --steel-lt:#3A3A3A;
+  --org:#E84A2A; --wht:#F4F0EB; --cream:#E8E2DA;
+  --gray:#8A8578; --gray-mid:#555048; --page-bg:#0D0D0D;
+}
+html{scroll-behavior:smooth;}
+body{background:var(--page-bg);font-family:'Barlow',sans-serif;color:var(--wht);font-size:14px;line-height:1.6;overflow-x:hidden;}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;height:52px;background:rgba(10,10,10,0.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--steel);display:flex;align-items:center;justify-content:space-between;padding:0 48px;z-index:9999;}
+.nav-mark{display:flex;align-items:center;gap:12px;text-decoration:none;}
+.nav-wordmark{font-family:'Barlow Condensed',sans-serif;font-size:20px;font-weight:900;letter-spacing:5px;text-transform:uppercase;color:var(--wht);}
+.nav-wordmark span{color:var(--org);}
+.nav-links{display:flex;gap:0;list-style:none;}
+.nav-links a{font-family:'Barlow Condensed',sans-serif;font-size:10px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:var(--gray);text-decoration:none;padding:0 14px;border-right:1px solid var(--steel);line-height:52px;transition:color 0.2s;}
+.nav-links li:first-child a{border-left:1px solid var(--steel);}
+.nav-links a:hover,.nav-links a.active{color:var(--org);}
+.nav-cta{font-family:'Barlow Condensed',sans-serif;font-size:10px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--org);text-decoration:none;padding:8px 18px;border:1px solid var(--org);border-radius:2px;transition:background 0.2s,color 0.2s;}
+.nav-cta:hover{background:var(--org);color:var(--wht);}
+.nav-mobile-btn{display:none;background:none;border:none;cursor:pointer;padding:6px;flex-direction:column;gap:5px;}
+.nav-mobile-btn span{display:block;width:22px;height:1px;background:var(--gray);}
+nav.open .nav-mobile-btn span{background:var(--org);}
+
+/* PAGE HERO */
+.page-hero{
+  padding:120px 80px 80px;
+  border-bottom:1px solid var(--steel);
+  position:relative;overflow:hidden;
+  background:var(--blk);
+}
+.page-hero-img{
+  position:absolute;inset:0;
+  background-image:url('images/cap-uas.jpg');
+  background-size:cover;background-position:center 60%;
+  filter:brightness(0.18) saturate(0.35);
+  z-index:0;
+}
+.page-hero-fade{position:absolute;bottom:0;left:0;right:0;height:55%;background:linear-gradient(to bottom,transparent,var(--blk));z-index:1;}
+.page-hero-inner{max-width:1200px;margin:0 auto;position:relative;z-index:2;}
+.page-hero-back{display:inline-flex;align-items:center;gap:8px;font-family:'Barlow Condensed',sans-serif;font-size:10px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gray);text-decoration:none;margin-bottom:28px;transition:color 0.2s;}
+.page-hero-back:hover{color:var(--org);}
+.page-hero-back::before{content:'←';font-size:12px;}
+.page-eyebrow{font-family:'Barlow Condensed',sans-serif;font-size:11px;font-weight:600;letter-spacing:5px;text-transform:uppercase;color:var(--org);margin-bottom:20px;}
+.page-title{font-family:'Barlow Condensed',sans-serif;font-size:clamp(48px,7vw,90px);font-weight:900;letter-spacing:3px;text-transform:uppercase;color:var(--wht);line-height:1;margin-bottom:4px;}
+.page-title .dim{color:var(--gray);}
+.page-rule{width:56px;height:3px;background:var(--org);margin:28px 0;}
+.page-tagline{font-size:16px;font-weight:300;color:var(--cream);max-width:580px;line-height:1.8;margin-bottom:40px;}
+.page-meta-row{display:flex;gap:40px;border-top:1px solid rgba(255,255,255,0.1);padding-top:28px;flex-wrap:wrap;}
+.meta-label{font-family:'Barlow Condensed',sans-serif;font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--org);margin-bottom:4px;}
+.meta-value{font-family:'Barlow Condensed',sans-serif;font-size:13px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--wht);}
+
+/* SECTIONS */
+section{border-bottom:1px solid var(--steel);}
+.section-alt{background:rgba(255,255,255,0.012);}
+.inner{max-width:1200px;margin:0 auto;padding:80px;}
+.section-label{font-family:'Barlow Condensed',sans-serif;font-size:10px;font-weight:700;letter-spacing:4px;text-transform:uppercase;color:var(--org);margin-bottom:8px;display:flex;align-items:center;gap:10px;}
+.section-label::after{content:'';flex:1;height:1px;background:var(--steel);}
+.section-title{font-family:'Barlow Condensed',sans-serif;font-size:clamp(24px,3.5vw,38px);font-weight:900;letter-spacing:2px;text-transform:uppercase;color:var(--wht);margin-bottom:16px;line-height:1;}
+.section-intro{font-size:14px;font-weight:300;color:var(--gray);max-width:600px;line-height:1.8;margin-bottom:48px;}
+
+/* PULL QUOTE */
+.pull-layout{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;}
+.pull-quote{font-family:'Barlow Condensed',sans-serif;font-size:clamp(22px,2.8vw,30px);font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--wht);line-height:1.25;border-left:3px solid var(--org);padding-left:24px;margin-bottom:28px;}
+.pull-context{font-size:13px;font-weight:300;color:var(--gray);line-height:1.8;margin-bottom:16px;}
+
+/* PROBLEM GRID */
+.problem-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--steel);border:1px solid var(--steel);}
+.problem-card{background:var(--blk);padding:32px;}
+.problem-num{font-family:'Barlow Condensed',sans-serif;font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--org);margin-bottom:14px;}
+.problem-text{font-size:13px;color:var(--cream);line-height:1.8;}
+.problem-text strong{color:var(--wht);}
+
+/* VALUE PILLARS */
+.pillar-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--steel);border:1px solid var(--steel);}
+.pillar{background:var(--char);padding:32px 28px 36px;transition:transform .25s ease,background .2s;}
+.pillar:hover{transform:translateY(-3px);background:#222;}
+.pillar-num{font-family:'Barlow Condensed',sans-serif;font-size:10px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--org);margin-bottom:14px;}
+.pillar-title{font-family:'Barlow Condensed',sans-serif;font-size:18px;font-weight:900;letter-spacing:1.5px;text-transform:uppercase;color:var(--wht);margin-bottom:12px;line-height:1.1;}
+.pillar-desc{font-size:13px;color:var(--gray);line-height:1.8;}
+
+/* SPLIT GRID */
+.split-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.split-card{border-radius:2px;padding:36px 32px 20px;transition:transform .25s ease;}
+.split-card:hover{transform:translateY(-3px);}
+.split-card.us{background:rgba(232,74,42,0.05);border:1px solid rgba(232,74,42,0.2);}
+.split-card.them{background:rgba(255,255,255,0.02);border:1px solid var(--steel);}
+.split-eyebrow{font-family:'Barlow Condensed',sans-serif;font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;margin-bottom:4px;}
+.split-card.us .split-eyebrow{color:var(--org);}
+.split-card.them .split-eyebrow{color:var(--gray);}
+.split-title{font-family:'Barlow Condensed',sans-serif;font-size:20px;font-weight:900;letter-spacing:2px;text-transform:uppercase;color:var(--wht);margin-bottom:20px;}
+.split-item{font-size:12.5px;line-height:1.6;padding:12px 0;border-bottom:1px solid rgba(255,255,255,0.05);display:flex;gap:12px;align-items:flex-start;}
+.split-card.us .split-item{color:var(--cream);}
+.split-card.them .split-item{color:var(--gray);}
+.split-item-mark{flex-shrink:0;font-weight:700;min-width:16px;padding-top:1px;}
+.split-card.us .split-item-mark{color:var(--org);}
+.split-card.them .split-item-mark{color:var(--steel-lt);}
+
+/* SERVICES LIST */
+.services-list{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;}
+.service-item{display:flex;gap:16px;align-items:flex-start;padding:18px 0;border-bottom:1px solid var(--steel);}
+.service-num{font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:900;color:var(--org);min-width:36px;line-height:1;}
+.service-text{font-size:13px;color:var(--cream);line-height:1.75;padding-top:4px;}
+.service-text strong{color:var(--wht);}
+
+/* CASE STUDY */
+.case-strip{background:var(--char);border:1px solid var(--steel);border-left:3px solid var(--org);border-radius:2px;padding:40px 44px;}
+.case-eyebrow{font-family:'Barlow Condensed',sans-serif;font-size:10px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--org);margin-bottom:16px;}
+.case-figure{font-family:'Barlow Condensed',sans-serif;font-size:clamp(32px,5vw,56px);font-weight:900;letter-spacing:2px;color:var(--wht);line-height:1;margin-bottom:20px;}
+.case-body{font-size:13.5px;font-weight:300;color:var(--cream);line-height:1.9;max-width:720px;}
+.case-note{margin-top:24px;font-family:'Barlow Condensed',sans-serif;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gray-mid);}
+
+/* CTA STRIP */
+.cta-strip{background:var(--char);border:1px solid var(--steel);border-radius:2px;padding:48px;display:flex;align-items:center;justify-content:space-between;gap:40px;}
+.cta-left{}
+.cta-label{font-family:'Barlow Condensed',sans-serif;font-size:10px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--org);margin-bottom:8px;}
+.cta-title{font-family:'Barlow Condensed',sans-serif;font-size:clamp(22px,3vw,32px);font-weight:900;letter-spacing:2px;text-transform:uppercase;color:var(--wht);line-height:1.1;margin-bottom:12px;}
+.cta-note{font-size:13px;font-weight:300;color:var(--gray);max-width:420px;line-height:1.75;}
+.cta-btn{display:inline-block;font-family:'Barlow Condensed',sans-serif;font-size:14px;font-weight:900;letter-spacing:4px;text-transform:uppercase;color:var(--wht);background:var(--org);padding:18px 40px;border-radius:2px;text-decoration:none;white-space:nowrap;transition:opacity 0.2s;flex-shrink:0;}
+.cta-btn:hover{opacity:0.85;}
+
+/* FOOTER */
+footer{background:var(--blk);padding:28px 80px;display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--steel);}
+.footer-left{display:flex;align-items:center;gap:14px;}
+.footer-wordmark{font-family:'Barlow Condensed',sans-serif;font-size:18px;font-weight:900;letter-spacing:5px;text-transform:uppercase;color:var(--wht);}
+.footer-wordmark span{color:var(--org);}
+.footer-tag{font-family:'Barlow Condensed',sans-serif;font-size:10px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--gray);}
+.footer-nav{display:flex;gap:0;list-style:none;}
+.footer-nav a{font-family:'Barlow Condensed',sans-serif;font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--gray);text-decoration:none;padding:0 14px;border-right:1px solid var(--steel);transition:color 0.2s;}
+.footer-nav li:first-child a{border-left:1px solid var(--steel);}
+.footer-nav a:hover{color:var(--org);}
+.footer-right{font-size:10px;color:var(--gray-mid);letter-spacing:0.3px;text-align:right;}
+
+/* REVEAL */
+body{animation:pageFade .35s ease;}
+@keyframes pageFade{from{opacity:0}to{opacity:1}}
+:root{--ease-out:cubic-bezier(.25,.46,.45,.94);}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .65s var(--ease-out),transform .65s var(--ease-out);}
+.reveal.visible{opacity:1;transform:none;}
+.reveal-d1{transition-delay:.09s;}.reveal-d2{transition-delay:.18s;}
+.reveal-d3{transition-delay:.27s;}.reveal-d4{transition-delay:.36s;}
+.stagger>*{opacity:0;transform:translateY(20px);transition:opacity .55s ease,transform .55s ease;}
+.stagger.visible>*{opacity:1;transform:none;}
+.stagger.visible>*:nth-child(1){transition-delay:.04s;}
+.stagger.visible>*:nth-child(2){transition-delay:.11s;}
+.stagger.visible>*:nth-child(3){transition-delay:.18s;}
+.stagger.visible>*:nth-child(4){transition-delay:.25s;}
+.stagger.visible>*:nth-child(5){transition-delay:.32s;}
+.stagger.visible>*:nth-child(6){transition-delay:.39s;}
+
+/* SOCIAL SIDEBAR */
+.social-sidebar{position:fixed;right:0;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;z-index:998;border:1px solid var(--steel);border-right:none;border-radius:3px 0 0 3px;overflow:hidden;}
+.social-sidebar a{display:flex;align-items:center;justify-content:center;width:38px;height:40px;background:var(--char);color:var(--gray);text-decoration:none;border-bottom:1px solid var(--steel);transition:color .2s,background .2s;}
+.social-sidebar a:last-child{border-bottom:none;}
+.social-sidebar a:hover{color:var(--org);background:var(--blk);}
+.social-sidebar svg{width:15px;height:15px;fill:currentColor;}
+.nav-social{display:none;gap:20px;padding:16px 24px;border-top:1px solid var(--steel);}
+.nav-social a{color:var(--gray);transition:color .2s;line-height:0;}
+.nav-social a:hover{color:var(--org);}
+.nav-social svg{width:18px;height:18px;fill:currentColor;}
+nav.open .nav-social{display:flex;}
+@media(min-width:901px){.social-sidebar{display:flex;}.nav-social{display:none!important;}}
+@media(max-width:900px){.social-sidebar{display:none;}}
+
+/* RESPONSIVE */
+@media(max-width:1024px){.inner,.page-hero{padding-left:40px;padding-right:40px;}footer{padding:24px 40px;}nav{padding:0 24px;}}
+@media(max-width:860px){
+  .nav-links,.nav-cta{display:none;}.nav-mobile-btn{display:flex;}
+  nav.open .nav-links{display:flex;flex-direction:column;position:fixed;top:52px;left:0;right:0;background:var(--blk);padding:16px 0;gap:0;z-index:9998;border-bottom:1px solid var(--steel);animation:navSlide .2s ease;}
+  @keyframes navSlide{from{opacity:0;transform:translateY(-8px);}to{opacity:1;transform:none;}}
+  nav.open .nav-links a{border:none;border-bottom:1px solid var(--steel);line-height:1;padding:16px 24px;font-size:13px;}
+  .inner{padding:56px 24px;}.page-hero{padding:100px 24px 56px;}
+  .pull-layout{grid-template-columns:1fr;}
+  .problem-grid,.split-grid{grid-template-columns:1fr;}
+  .pillar-grid{grid-template-columns:1fr;}
+  .services-list{grid-template-columns:1fr;}
+  .cta-strip{flex-direction:column;align-items:flex-start;padding:32px 28px;}
+  footer{flex-direction:column;gap:16px;padding:24px;text-align:center;}.footer-nav{display:none;}.footer-right{text-align:center;}
+}
+@media(max-width:520px){.page-meta-row{gap:24px;}}
+</style>
+</head>
+<body>
+
+<nav id="main-nav">
+  <a href="index.html" class="nav-mark">
+    <svg width="22" height="26" viewBox="0 0 110 130" xmlns="http://www.w3.org/2000/svg"><polygon points="55,4 80,52 55,44 30,52" fill="#E84A2A"/><polygon points="55,44 55,90 45,68 30,52" fill="#7A1A08"/><polygon points="55,44 55,90 65,68 80,52" fill="#C03018"/><polygon points="48,82 55,90 62,82 55,78" fill="#E84A2A"/><polygon points="4,110 30,52 46,72 30,95" fill="#7A1A08"/><polygon points="106,110 80,52 64,72 80,95" fill="#C03018"/><polygon points="4,110 30,95 55,110 46,72" fill="#3D1005"/><polygon points="106,110 80,95 55,110 64,72" fill="#5A1A0A"/></svg>
+    <span class="nav-wordmark">ANIMO<span>.</span></span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html#capabilities">Capabilities</a></li>
+    <li><a href="index.html#projects">Projects</a></li>
+    <li><a href="index.html#regions">Regions</a></li>
+    <li><a href="pre-deploy-advisory.html">Pre-Deployment Advisory</a></li>
+    <li><a href="oem-partners.html" class="active">OEM Partners</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="nav-cta">Partner With Us</a>
+  <button class="nav-mobile-btn" aria-label="Menu" onclick="document.getElementById('main-nav').classList.toggle('open')">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-social">
+    <a href="https://www.linkedin.com/company/animo-solutions/" target="_blank" rel="noopener" aria-label="LinkedIn">
+      <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+    </a>
+    <a href="https://www.facebook.com/animoprecision" target="_blank" rel="noopener" aria-label="Facebook">
+      <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+    </a>
+    <a href="https://www.instagram.com/animosolutions/" target="_blank" rel="noopener" aria-label="Instagram">
+      <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+    </a>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="page-hero-img"></div>
+  <div class="page-hero-fade"></div>
+  <div class="page-hero-inner">
+    <a href="index.html" class="page-hero-back">Back to Animo</a>
+    <div class="page-eyebrow">OEM Partners</div>
+    <h1 class="page-title">Your Platform.<br><span class="dim">Our Fielding Capability.</span></h1>
+    <div class="page-rule"></div>
+    <p class="page-tagline">We partner with UAS manufacturers to extend their reach into markets and environments where standard support structures don't operate — protecting both the project and the follow-on order.</p>
+    <div class="page-meta-row">
+      <div><div class="meta-label">Role</div><div class="meta-value">In-Country FSR &amp; Training Partner</div></div>
+      <div><div class="meta-label">Regions</div><div class="meta-value">Africa · Middle East · Asia</div></div>
+      <div><div class="meta-label">Structure</div><div class="meta-value">Referred or Direct Engagement</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- THE OPPORTUNITY -->
+<section id="opportunity">
+  <div class="inner">
+    <div class="section-label reveal">01 — The Opportunity</div>
+    <h2 class="section-title reveal reveal-d1">We See What Happens After Delivery</h2>
+    <div class="pull-layout">
+      <div class="reveal reveal-d2">
+        <p class="pull-quote">We know what you know. Most end users don't.</p>
+        <p class="pull-context">When an OEM sells a platform into Africa, the Middle East, or Asia, the gap between delivery and operational success is rarely a hardware problem. It's training, local logistics, support continuity, and the absence of someone on the ground who understands the system at a technical level.</p>
+        <p class="pull-context">We see this gap from both sides. We've been on-site when $20M of aircraft never entered service. We've been asked to validate — and advise against — $5M procurement decisions. We understand what it costs when a project fails to reach operational status, and we know what it takes to prevent that.</p>
+        <p class="pull-context">An OEM that recommends Animo as their in-country FSR and training partner isn't just solving a support problem. They're protecting the project trajectory — and the follow-on orders that only come through when the first deployment works.</p>
+      </div>
+      <div class="reveal reveal-d3">
+        <div class="problem-grid">
+          <div class="problem-card">
+            <div class="problem-num">01</div>
+            <div class="problem-text">Your platform reaches the client. <strong>Your standard support chain doesn't reach the country.</strong> Training, maintenance, and recurrency support fall into a gap that the client isn't equipped to fill alone.</div>
+          </div>
+          <div class="problem-card">
+            <div class="problem-num">02</div>
+            <div class="problem-text">End users in remote or complex environments often <strong>lack the technical depth to troubleshoot, optimise, or sustain</strong> the platform through the first operational period — when most failures occur.</div>
+          </div>
+          <div class="problem-card">
+            <div class="problem-num">03</div>
+            <div class="problem-text">A project that stalls in deployment <strong>kills the follow-on order.</strong> Procurement plans that called for fleet expansion don't survive a first deployment that failed to prove capability.</div>
+          </div>
+          <div class="problem-card">
+            <div class="problem-num">04</div>
+            <div class="problem-text">Without a credible in-country technical partner, <strong>you are relying on the client to self-sustain</strong> in environments that have broken better-resourced operations than theirs.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT WE PROVIDE -->
+<section id="services" class="section-alt">
+  <div class="inner">
+    <div class="section-label reveal">02 — What We Provide</div>
+    <h2 class="section-title reveal reveal-d1">In-Country Capability You Can Stand Behind</h2>
+    <p class="section-intro reveal reveal-d2">A structured fielding partnership — from first deployment through sustained operations. Referred by the OEM, accountable to the project.</p>
+    <div class="pillar-grid reveal stagger">
+      <div class="pillar">
+        <div class="pillar-num">01</div>
+        <div class="pillar-title">FSR Program</div>
+        <div class="pillar-desc">Dedicated Field Service Representative embedded with the client unit through the initial operational period. On-site technical oversight, troubleshooting, and performance reporting — structured as a 3 or 6-month program with extension options.</div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">02</div>
+        <div class="pillar-title">Operator Training</div>
+        <div class="pillar-desc">OEM-aligned operator and maintenance training delivered in-country, in the client's operating environment. We train to the conditions they'll actually fly in — not classroom standards that don't translate to the field.</div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">03</div>
+        <div class="pillar-title">Recurrency &amp; Sustainment</div>
+        <div class="pillar-desc">Scheduled return visits to maintain operator currency, assess platform performance, and address any sustainment issues before they affect mission readiness. Keeps the capability alive between OEM support cycles.</div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">04</div>
+        <div class="pillar-title">Acceptance Testing</div>
+        <div class="pillar-desc">On-site support through Factory Acceptance Testing and Site Acceptance Testing. We verify the platform meets specification in the client's actual environment — not under factory conditions — before the OEM's handover is complete.</div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">05</div>
+        <div class="pillar-title">C4ISR Integration</div>
+        <div class="pillar-desc">Where the engagement requires it, we integrate the platform into the client's existing or new C4ISR architecture — ensuring the data the aircraft generates is properly collected, processed, and acted on.</div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">06</div>
+        <div class="pillar-title">FOB Operations</div>
+        <div class="pillar-desc">Forward Operating Base setup and management for remote deployments. Logistics, maintenance cycles, crew scheduling, and operational rhythm — the groundwork that makes a deployment sustainable rather than a one-off demonstration.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW THE PARTNERSHIP WORKS -->
+<section id="structure">
+  <div class="inner">
+    <div class="section-label reveal">03 — Partnership Structure</div>
+    <h2 class="section-title reveal reveal-d1">How It Works</h2>
+    <p class="section-intro reveal reveal-d2">Two models. Both structured to protect the project and the OEM relationship.</p>
+    <div class="split-grid reveal stagger">
+      <div class="split-card us">
+        <div class="split-eyebrow">Model A</div>
+        <div class="split-title">OEM-Referred Partnership</div>
+        <div class="split-item"><div class="split-item-mark">→</div><div>OEM recommends Animo to the client as their preferred in-country FSR and training partner</div></div>
+        <div class="split-item"><div class="split-item-mark">→</div><div>Animo is contracted directly by the client for FSR, training, and sustainment services</div></div>
+        <div class="split-item"><div class="split-item-mark">→</div><div>OEM retains the client relationship; Animo handles in-country technical delivery</div></div>
+        <div class="split-item"><div class="split-item-mark">→</div><div>Performance reporting flows back to the OEM, supporting warranty and product improvement</div></div>
+        <div class="split-item"><div class="split-item-mark">→</div><div>Project success creates the conditions for the follow-on procurement to proceed</div></div>
+      </div>
+      <div class="split-card them">
+        <div class="split-eyebrow">Model B</div>
+        <div class="split-title">OEM Sub-Contract</div>
+        <div class="split-item"><div class="split-item-mark">—</div><div>OEM includes Animo in the project proposal as a named in-country technical partner</div></div>
+        <div class="split-item"><div class="split-item-mark">—</div><div>Animo is sub-contracted by the OEM, operating under the OEM's programme structure</div></div>
+        <div class="split-item"><div class="split-item-mark">—</div><div>Strengthens the OEM's bid by demonstrating a credible Africa / ME / Asia fielding capability</div></div>
+        <div class="split-item"><div class="split-item-mark">—</div><div>Suitable for tenders or government contracts requiring demonstrated in-country support</div></div>
+        <div class="split-item"><div class="split-item-mark">—</div><div>Animo operates transparently — no competing interests, no product to sell</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FIELD EVIDENCE -->
+<section id="evidence" class="section-alt">
+  <div class="inner">
+    <div class="section-label reveal">04 — Field Evidence</div>
+    <h2 class="section-title reveal reveal-d1">What Happens Without This</h2>
+    <p class="section-intro reveal reveal-d2">Two real cases, anonymised. Both involve platforms from credible OEMs — the failure was not the hardware.</p>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="reveal stagger">
+      <div class="case-strip">
+        <div class="case-eyebrow">Case Study 01 — Fleet Failure</div>
+        <div class="case-figure">$20M. Zero Flight Hours.</div>
+        <div class="case-body">While supporting an active UAS operation in the field, our team encountered twelve aircraft from a credible OEM sitting in a hangar. A $20M contract. Never entered service.<br><br>A brief conversation surfaced the issue: the platform had not been evaluated against the client's actual environmental and operational conditions prior to procurement. No one had been on the ground to verify compatibility. The aircraft had been delivered. The capability had not. The OEM's follow-on order never materialised.</div>
+        <div class="case-note">Client identity withheld — verified field engagement</div>
+      </div>
+      <div class="case-strip">
+        <div class="case-eyebrow">Case Study 02 — Early Intervention</div>
+        <div class="case-figure">$5M Acquisition. Stopped In Time.</div>
+        <div class="case-body">Operating as FSR on an active programme, our team was asked for a technical opinion on a $5M intelligence-gathering UAS nearing final procurement approval. A specification review identified sustainment and support requirements the platform could not meet within the client's operating environment and resource base.<br><br>We advised against the acquisition. The OEM that would have supplied the platform avoided a failed deployment — and the reputational cost that follows one.</div>
+        <div class="case-note">Client identity withheld — verified field engagement</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT ANIMO BRINGS -->
+<section id="credentials">
+  <div class="inner">
+    <div class="section-label reveal">05 — Why Animo</div>
+    <h2 class="section-title reveal reveal-d1">What We Bring To The Partnership</h2>
+    <p class="section-intro reveal reveal-d2">Independent. Technically credible. Operationally experienced in the environments your clients operate in.</p>
+    <div class="services-list reveal stagger">
+      <div class="service-item">
+        <div class="service-num">01</div>
+        <div class="service-text"><strong>14 countries, 3 continents</strong> — active operational experience in Africa, the Middle East, and Asia across military, government, and civil programmes.</div>
+      </div>
+      <div class="service-item">
+        <div class="service-num">02</div>
+        <div class="service-text"><strong>No competing product interests</strong> — we do not manufacture, distribute, or represent equipment. Our value to the OEM relationship is our independence.</div>
+      </div>
+      <div class="service-item">
+        <div class="service-num">03</div>
+        <div class="service-text"><strong>FSR programme capability</strong> — structured 3 and 6-month deployments with reporting, recurrency support, and direct client interface.</div>
+      </div>
+      <div class="service-item">
+        <div class="service-num">04</div>
+        <div class="service-text"><strong>Multi-platform experience</strong> — fixed-wing VTOL, multi-rotor, FPV, EO/IR payloads, and C4ISR integration across multiple OEM platforms.</div>
+      </div>
+      <div class="service-item">
+        <div class="service-num">05</div>
+        <div class="service-text"><strong>Established client relationships</strong> — Ministry and Department of Defence clients, special units, border security, mining security, and OEM procurement agencies.</div>
+      </div>
+      <div class="service-item">
+        <div class="service-num">06</div>
+        <div class="service-text"><strong>Discreet by design</strong> — we operate within established command structures, respect programme confidentiality, and do not publicise client engagements.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="contact">
+  <div class="inner">
+    <div class="cta-strip reveal">
+      <div class="cta-left">
+        <div class="cta-label">Start The Conversation</div>
+        <div class="cta-title">Let's Build The Partnership.</div>
+        <p class="cta-note">If you are evaluating in-country fielding options for an active or upcoming programme in Africa, the Middle East, or Asia — we are worth a conversation before you commit to a structure.</p>
+      </div>
+      <a href="contact.html" class="cta-btn">Get In Touch</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-left">
+    <svg width="18" height="22" viewBox="0 0 110 130" xmlns="http://www.w3.org/2000/svg"><polygon points="55,4 80,52 55,44 30,52" fill="#E84A2A"/><polygon points="55,44 55,90 45,68 30,52" fill="#7A1A08"/><polygon points="55,44 55,90 65,68 80,52" fill="#C03018"/><polygon points="48,82 55,90 62,82 55,78" fill="#E84A2A"/><polygon points="4,110 30,52 46,72 30,95" fill="#7A1A08"/><polygon points="106,110 80,52 64,72 80,95" fill="#C03018"/><polygon points="4,110 30,95 55,110 46,72" fill="#3D1005"/><polygon points="106,110 80,95 55,110 64,72" fill="#5A1A0A"/></svg>
+    <span class="footer-wordmark">ANIMO<span>.</span></span>
+    <span class="footer-tag">Precision Solutions</span>
+  </div>
+  <ul class="footer-nav">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="pre-deploy-advisory.html">Pre-Deployment Advisory</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="footer-right">© 2026 Animo Defence Solutions (Pty) Ltd<br>Mission-Ready. Field-Proven Execution.</div>
+</footer>
+
+<script src="js/animo.js" defer></script>
+
+<!-- SOCIAL SIDEBAR -->
+<div class="social-sidebar">
+  <a href="https://www.linkedin.com/company/animo-solutions/" target="_blank" rel="noopener" aria-label="LinkedIn">
+    <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+  </a>
+  <a href="https://www.facebook.com/animoprecision" target="_blank" rel="noopener" aria-label="Facebook">
+    <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+  </a>
+  <a href="https://www.instagram.com/animosolutions/" target="_blank" rel="noopener" aria-label="Instagram">
+    <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+  </a>
+</div>
+</body>
+</html>
